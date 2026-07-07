@@ -1,0 +1,37 @@
+{
+  "identifier": "3F5D0A10-0000-0000-0000-000000000001",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {},
+  "subscriptionGroups": [
+    {
+      "id": "21000000",
+      "localizations": [],
+      "name": "Mealtiming Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "1.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "21000001",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Fasting streak history and custom window presets",
+              "displayName": "Mealtiming Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "mealtiming.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Mealtiming Pro Monthly",
+          "subscriptionGroupID": "21000000",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": "1"
+}
